@@ -1,0 +1,22 @@
+/* Bovenplaatselijk: dezelfde rustige blauwe/oranje vormgeving als Tychikus. */
+.shared-filter .field{margin:0;max-width:320px}
+.shared-filter [data-shared-route]:not(:empty){margin-top:12px}
+.shared-card h3{margin:10px 0 6px}
+.shared-source{background:#e2efff;color:#165bb3}
+.shared-status{background:#fff1df;color:#785019}
+.shared-preview,.shared-body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
+.shared-body{margin:14px 0}
+.shared-file{padding:9px 0;border-top:1px solid var(--line)}
+.shared-file-row{display:flex;gap:12px;align-items:center;justify-content:space-between;overflow-wrap:anywhere}
+.shared-file-row span{min-width:0}
+.shared-image{max-height:360px;max-width:100%;width:auto;object-fit:contain;display:block;margin:4px 0 9px;border-radius:8px;background:#edf3f9}
+.shared-image[hidden],[data-shared-churches][hidden]{display:none}
+.shared-audience{border:1px solid var(--line);border-radius:8px;margin:12px 0;padding:12px}
+.shared-audience legend{font-weight:650;color:var(--blue)}
+.shared-audience [data-shared-churches]{max-height:220px;overflow:auto;padding:6px 12px;border-left:3px solid #e2efff}
+.shared-error{color:#982525;font-weight:600;overflow-wrap:anywhere}
+.shared-history{display:grid;gap:3px;padding:9px 11px;background:#edf4fc;border-radius:8px;font-size:.86rem}
+.shared-notice-link{margin-bottom:12px}
+[data-shared-form] textarea{min-height:110px}
+[data-shared-form] button:disabled{opacity:.6;cursor:default}
+@media(max-width:620px){.shared-file-row{align-items:flex-start;flex-wrap:wrap}.shared-filter .field{max-width:100%}}
